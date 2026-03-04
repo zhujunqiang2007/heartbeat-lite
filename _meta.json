@@ -1,0 +1,10 @@
+{
+  "name": "heartbeat-lite",
+  "version": "1.0.0",
+  "description": "轻量版AI主动思考系统 — 成本降低80%，效果更精准",
+  "author": "xiaoba",
+  "icon": "🦞",
+  "tags": ["heartbeat", "proactive", "thinking", "cost-effective", "autonomous"],
+  "homepage": "https://github.com/xiaoba/heartbeat-lite",
+  "license": "MIT"
+}
